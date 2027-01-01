@@ -35,6 +35,15 @@ For PyTorch GPU support, install the build matching your CUDA setup from the off
 .
 ├── README.md
 ├── requirements.txt
+├── code/
+│   ├── README.md
+│   ├── day-01.py
+│   ├── day-02.py
+│   ├── day-03.py
+│   ├── day-04.py
+│   ├── day-05.py
+│   ├── day-06.py
+│   └── day-07.py
 └── days/
     ├── day-01.md
     ├── day-02.md
@@ -44,6 +53,10 @@ For PyTorch GPU support, install the build matching your CUDA setup from the off
     ├── day-06.md
     └── day-07.md
 ```
+
+## Run the code
+
+Standalone Python examples for Days 1–7 are in the `code/` folder. Install the dependencies with `python -m pip install -r requirements.txt`, then run a day from the repository root, for example `python code/day-01.py`. See [`code/README.md`](code/README.md) for details.
 
 ## Important dataset note
 
